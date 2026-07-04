@@ -1,0 +1,11 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.vscode/
+.idea/
+
+# nothing to build — this is a static, client-side app with no dependencies
+node_modules/
+dist/
